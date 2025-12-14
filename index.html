@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 6</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    
+    /* Estilo do Botão de Áudio */
+    .audio-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.3em;
+      color: #CD212A;
+      vertical-align: middle;
+      transition: transform 0.2s, color 0.2s;
+      padding: 0 5px;
+    }
+    .audio-btn:hover {
+        transform: scale(1.2);
+        color: #008C45;
+    }
+    .audio-btn:active {
+        transform: scale(0.9);
+    }
+
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    
+    .gabarito-oculto {
+      background-color: #b21b22;
+      color: #b21b22;
+      border-radius: 4px;
+      padding: 2px 6px;
+      font-weight: bold;
+      transition: color 0.3s, background-color 0.3s;
+      cursor: pointer;
+      border: 1px dashed #b21b22;
+      user-select: none;
+    }
+    .gabarito-oculto:hover {
+      background-color: #fff0f1;
+      color: #b21b22;
+    }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+        font-size: 0.9em;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+        font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Script de Áudio (SpeechSynthesis) -->
+<script>
+    function speak(text) {
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'it-IT';
+        utterance.rate = 0.9; 
+        utterance.pitch = 1;
+        const voices = window.speechSynthesis.getVoices();
+        const italianVoice = voices.find(voice => voice.lang.includes('it'));
+        if (italianVoice) {
+            utterance.voice = italianVoice;
+        }
+        window.speechSynthesis.speak(utterance);
+    }
+</script>
+
+<h1>📘 Aula 6: Meu Refúgio 🇮🇹<br>(Il Mio Rifugio)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao e bentornato/a alla sesta lezione!</em> Hoje vamos entrar no nosso espaço mais pessoal: o quarto de dormir (<em>la camera da letto</em>). Este é o nosso refúgio, o lugar onde descansamos e guardamos nossas coisas. Para descrever este ambiente em detalhes, aprenderemos a usar as <strong>preposições de lugar</strong> (em cima, embaixo, dentro, etc.) e as expressões <strong>c'è / ci sono</strong> (há / existe / existem). Com as ferramentas desta aula, você será capaz de descrever exatamente onde cada objeto está no seu quarto, uma habilidade essencial para construir frases mais complexas e detalhadas. <em>Andiamo a scoprire cosa c'è nella tua stanza!</em> (Vamos descobrir o que há no seu quarto!)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: O Quarto de Dormir</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>La camera da letto</strong> <button class="audio-btn" onclick="speak('La camera da letto')">🔊</button></td>
+    <td>O quarto de dormir<br><span class="ipa">/la ˈka.me.ra da ˈlɛt.to/</span><br><span class="pronuncia-guia">(La CÁ-me-ra da LÉT-to)</span></td>
+    <td><strong>La finestra</strong> <button class="audio-btn" onclick="speak('La finestra')">🔊</button></td>
+    <td>A janela<br><span class="ipa">/la fiˈnɛ.stra/</span><br><span class="pronuncia-guia">(La fi-NÉS-tra)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il letto</strong> <button class="audio-btn" onclick="speak('Il letto')">🔊</button></td>
+    <td>A cama<br><span class="ipa">/il ˈlɛt.to/</span><br><span class="pronuncia-guia">(Il LÉT-to)</span></td>
+    <td><strong>La porta</strong> <button class="audio-btn" onclick="speak('La porta')">🔊</button></td>
+    <td>A porta<br><span class="ipa">/la ˈpɔr.ta/</span><br><span class="pronuncia-guia">(La PÓR-ta)</span></td>
+  </tr>
+  <tr>
+    <td><strong>L'armadio</strong> <button class="audio-btn" onclick="speak('L\'armadio')">🔊</button></td>
+    <td>O guarda-roupa<br><span class="ipa">/larˈma.djo/</span><br><span class="pronuncia-guia">(Lar-MÁ-dio)</span></td>
+    <td><strong>La scrivania</strong> <button class="audio-btn" onclick="speak('La scrivania')">🔊</button></td>
+    <td>A escrivaninha<br><span class="ipa">/la skri.vaˈni.a/</span><br><span class="pronuncia-guia">(La scri-va-NÍ-a)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il comodino</strong> <button class="audio-btn" onclick="speak('Il comodino')">🔊</button></td>
+    <td>A mesa de cabeceira<br><span class="ipa">/il ko.moˈdi.no/</span><br><span class="pronuncia-guia">(Il co-mo-DÍ-no)</span></td>
+    <td><strong>La sedia</strong> <button class="audio-btn" onclick="speak('La sedia')">🔊</button></td>
+    <td>A cadeira<br><span class="ipa">/la ˈsɛ.dja/</span><br><span class="pronuncia-guia">(La SÉ-dia)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il cuscino</strong> <button class="audio-btn" onclick="speak('Il cuscino')">🔊</button></td>
+    <td>O travesseiro<br><span class="ipa">/il kuʃˈʃi.no/</span><br><span class="pronuncia-guia">(Il cu-SHÍ-no)</span></td>
+    <td><strong>I vestiti</strong> <button class="audio-btn" onclick="speak('I vestiti')">🔊</button></td>
+    <td>As roupas<br><span class="ipa">/i veˈsti.ti/</span><br><span class="pronuncia-guia">(I ves-TÍ-ti)</span></td>
+  </tr>
+   <tr>
+    <td><strong>La coperta</strong> <button class="audio-btn" onclick="speak('La coperta')">🔊</button></td>
+    <td>O cobertor<br><span class="ipa">/la koˈpɛr.ta/</span><br><span class="pronuncia-guia">(La co-PÉR-ta)</span></td>
+    <td><strong>Le scarpe</strong> <button class="audio-btn" onclick="speak('Le scarpe')">🔊</button></td>
+    <td>Os sapatos<br><span class="ipa">/le ˈskar.pe/</span><br><span class="pronuncia-guia">(Le SCÁR-pe)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Le lenzuola</strong> <button class="audio-btn" onclick="speak('Le lenzuola')">🔊</button></td>
+    <td>Os lençóis<br><span class="ipa">/le lenˈtswɔ.la/</span><br><span class="pronuncia-guia">(Le len-TSUÔ-la)</span></td>
+    <td><strong>Il computer</strong> <button class="audio-btn" onclick="speak('Il computer')">🔊</button></td>
+    <td>O computador<br><span class="ipa">/il komˈpju.ter/</span><br><span class="pronuncia-guia">(Il com-PIÚ-ter)</span></td>
+  </tr>
+   <tr>
+    <td><strong>La sveglia</strong> <button class="audio-btn" onclick="speak('La sveglia')">🔊</button></td>
+    <td>O despertador<br><span class="ipa">/la ˈzveʎ.ʎa/</span><br><span class="pronuncia-guia">(La ZVÉ-lha)</span></td>
+    <td><strong>Il cassetto</strong> <button class="audio-btn" onclick="speak('Il cassetto')">🔊</button></td>
+    <td>A gaveta<br><span class="ipa">/il kasˈset.to/</span><br><span class="pronuncia-guia">(Il cas-SÉT-to)</span></td>
+  </tr>
+    <tr>
+    <td><strong>La lampada</strong> <button class="audio-btn" onclick="speak('La lampada')">🔊</button></td>
+    <td>A luminária / O abajur<br><span class="ipa">/la ˈlam.pa.da/</span><br><span class="pronuncia-guia">(La LÁM-pa-da)</span></td>
+    <td><strong>Il disordine</strong> <button class="audio-btn" onclick="speak('Il disordine')">🔊</button></td>
+    <td>A bagunça<br><span class="ipa">/il diˈzor.di.ne/</span><br><span class="pronuncia-guia">(Il di-ZÓR-di-ne)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il tappeto</strong> <button class="audio-btn" onclick="speak('Il tappeto')">🔊</button></td>
+    <td>O tapete<br><span class="ipa">/il tapˈpe.to/</span><br><span class="pronuncia-guia">(Il tap-PÊ-to)</span></td>
+    <td><strong>L'ordine</strong> <button class="audio-btn" onclick="speak('L\'ordine')">🔊</button></td>
+    <td>A ordem<br><span class="ipa">/ˈlor.di.ne/</span><br><span class="pronuncia-guia">(LÓR-di-ne)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 Indicando Existência: C'È e CI SONO</h4>
+  <p>Para dizer "há", "existe" ou "tem" (no sentido de existência), o italiano usa duas formas: <strong>c'è</strong> para o singular e <strong>ci sono</strong> para o plural. A estrutura é muito simples:</p>
+  <ul>
+      <li><strong>C'è</strong> (pronúncia: "tché") = Usado antes de um substantivo <strong>singular</strong>.</li>
+      <li><strong>Ci sono</strong> (pronúncia: "tchi sôno") = Usado antes de um substantivo <strong>plural</strong>.</li>
+  </ul>
+  
+  <h4>Exemplos de Uso</h4>
+   <table>
+    <tr><th>Forma</th><th>Frase Exemplo + Áudio</th><th>Tradução</th></tr>
+    <tr><td>C'è</td><td>Nella mia camera <strong>c'è un letto</strong>. <button class="audio-btn" onclick="speak('Nella mia camera c\'è un letto.')">🔊</button></td><td>No meu quarto há uma cama.</td></tr>
+    <tr><td>Ci sono</td><td>Sul letto <strong>ci sono due cuscini</strong>. <button class="audio-btn" onclick="speak('Sul letto ci sono due cuscini.')">🔊</button></td><td>Em cima da cama há dois travesseiros.</td></tr>
+    <tr><td>C'è (negativo)</td><td><strong>Non c'è</strong> la televisione. <button class="audio-btn" onclick="speak('Non c\'è la televisione.')">🔊</button></td><td>Não há a televisão.</td></tr>
+    <tr><td>Ci sono (negativo)</td><td><strong>Non ci sono</strong> quadri. <button class="audio-btn" onclick="speak('Non ci sono quadri.')">🔊</button></td><td>Não há quadros.</td></tr>
+    <tr><td>C'è (pergunta)</td><td><strong>C'è</strong> un armadio? <button class="audio-btn" onclick="speak('C\'è un armadio?')">🔊</button></td><td>Há um guarda-roupa?</td></tr>
+    <tr><td>Ci sono (pergunta)</td><td><strong>Ci sono</strong> libri sulla scrivania? <button class="audio-btn" onclick="speak('Ci sono libri sulla scrivania?')">🔊</button></td><td>Há livros na escrivaninha?</td></tr>
+  </table>
+</div>
+
+<div class="nota-gramatical">
+    <h4>💡 Preposições de Lugar (Le Preposizioni di Luogo)</h4>
+    <p>As preposições de lugar são palavras pequenas mas poderosas que nos dizem onde as coisas estão. Muitas delas são seguidas pela preposição "a" quando o objeto seguinte é especificado.</p>
+    <table>
+        <tr><th>Preposição + Áudio</th><th>Tradução</th><th>Exemplo + Áudio</th></tr>
+        <tr><td><strong>Su / Sopra</strong> <button class="audio-btn" onclick="speak('Su, Sopra')">🔊</button></td><td>Em cima de, Sobre</td><td>Il libro è <strong>sul</strong> tavolo. <button class="audio-btn" onclick="speak('Il libro è sul tavolo.')">🔊</button> (<em>su + il = sul</em>)</td></tr>
+        <tr><td><strong>Sotto</strong> <button class="audio-btn" onclick="speak('Sotto')">🔊</button></td><td>Debaixo de, Sob</td><td>Le scarpe sono <strong>sotto</strong> il letto. <button class="audio-btn" onclick="speak('Le scarpe sono sotto il letto.')">🔊</button></td></tr>
+        <tr><td><strong>Dentro</strong> <button class="audio-btn" onclick="speak('Dentro')">🔊</button></td><td>Dentro de</td><td>I vestiti sono <strong>dentro</strong> l'armadio. <button class="audio-btn" onclick="speak('I vestiti sono dentro l\'armadio.')">🔊</button></td></tr>
+        <tr><td><strong>Fuori</strong> <button class="audio-btn" onclick="speak('Fuori')">🔊</button></td><td>Fora de</td><td>Il gatto è <strong>fuori</strong> dalla stanza. <button class="audio-btn" onclick="speak('Il gatto è fuori dalla stanza.')">🔊</button></td></tr>
+        <tr><td><strong>Davanti a</strong> <button class="audio-btn" onclick="speak('Davanti a')">🔊</button></td><td>Na frente de</td><td>La sedia è <strong>davanti alla</strong> scrivania. <button class="audio-btn" onclick="speak('La sedia è davanti alla scrivania.')">🔊</button></td></tr>
+        <tr><td><strong>Dietro</strong> <button class="audio-btn" onclick="speak('Dietro')">🔊</button></td><td>Atrás de</td><td>Il quadro è <strong>dietro</strong> il letto. <button class="audio-btn" onclick="speak('Il quadro è dietro il letto.')">🔊</button></td></tr>
+        <tr><td><strong>Vicino a</strong> <button class="audio-btn" onclick="speak('Vicino a')">🔊</button></td><td>Perto de</td><td>Il comodino è <strong>vicino al</strong> letto. <button class="audio-btn" onclick="speak('Il comodino è vicino al letto.')">🔊</button></td></tr>
+        <tr><td><strong>Accanto a</strong> <button class="audio-btn" onclick="speak('Accanto a')">🔊</button></td><td>Ao lado de</td><td>La lampada è <strong>accanto al</strong> computer. <button class="audio-btn" onclick="speak('La lampada è accanto al computer.')">🔊</button></td></tr>
+        <tr><td><strong>Di fronte a</strong> <button class="audio-btn" onclick="speak('Di fronte a')">🔊</button></td><td>Em frente a</td><td>L'armadio è <strong>di fronte alla</strong> finestra. <button class="audio-btn" onclick="speak('L\'armadio è di fronte alla finestra.')">🔊</button></td></tr>
+        <tr><td><strong>Tra / Fra</strong> <button class="audio-btn" onclick="speak('Tra, Fra')">🔊</button></td><td>Entre</td><td>Il letto è <strong>tra</strong> il muro e l'armadio. <button class="audio-btn" onclick="speak('Il letto è tra il muro e l\'armadio.')">🔊</button></td></tr>
+    </table>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. C'è un letto nella mia camera. <button class="audio-btn" onclick="speak('C\'è un letto nella mia camera.')">🔊</button></td><td><span class="ipa">/tʃɛ un ˈlɛt.to ˈnel.la ˈmi.a ˈka.me.ra/</span><br><span class="pronuncia-guia">(Tché un LÉT-to NÉL-la MÍ-a CÁ-me-ra)</span></td><td>Há uma cama no meu quarto.</td></tr>
+    <tr><td>2. Ci sono due cuscini sul letto. <button class="audio-btn" onclick="speak('Ci sono due cuscini sul letto.')">🔊</button></td><td><span class="ipa">/tʃi ˈso.no ˈdu.e kuʃˈʃi.ni sul ˈlɛt.to/</span><br><span class="pronuncia-guia">(Tchi SÔ-no DÚ-e cu-SHÍ-ni sul LÉT-to)</span></td><td>Há dois travesseiros em cima da cama.</td></tr>
+    <tr><td>3. Cosa c'è sul tuo comodino? <button class="audio-btn" onclick="speak('Cosa c\'è sul tuo comodino?')">🔊</button></td><td><span class="ipa">/ˈkɔ.za tʃɛ sul ˈtu.o ko.moˈdi.no/</span><br><span class="pronuncia-guia">(CÓ-za tché sul TÚ-o co-mo-DÍ-no?)</span></td><td>O que há na sua mesa de cabeceira?</td></tr>
+    <tr><td>4. Sul mio comodino c'è una lampada e un libro. <button class="audio-btn" onclick="speak('Sul mio comodino c\'è una lampada e un libro.')">🔊</button></td><td><span class="ipa">/sul ˈmi.o ko.moˈdi.no tʃɛ ˈu.na ˈlam.pa.da e un ˈli.bro/</span><br><span class="pronuncia-guia">(Sul MÍ-o co-mo-DÍ-no tché Ú-na LÁM-pa-da e un LÍ-bro)</span></td><td>Na minha mesa de cabeceira há uma luminária e um livro.</td></tr>
+    <tr><td>5. Non ci sono finestre in questa stanza. <button class="audio-btn" onclick="speak('Non ci sono finestre in questa stanza.')">🔊</button></td><td><span class="ipa">/non tʃi ˈso.no fiˈnɛ.stre in ˈkwe.sta ˈstan.tsa/</span><br><span class="pronuncia-guia">(Non tchi SÔ-no fi-NÉS-tre in QUÊS-ta STÁN-tsa)</span></td><td>Não há janelas neste cômodo.</td></tr>
+    <tr><td>6. C'è un grande armadio davanti al letto. <button class="audio-btn" onclick="speak('C\'è un grande armadio davanti al letto.')">🔊</button></td><td><span class="ipa">/tʃɛ un ˈɡran.de arˈma.djo daˈvan.ti al ˈlɛt.to/</span><br><span class="pronuncia-guia">(Tché un GRÁN-de ar-MÁ-dio da-VÁN-ti al LÉT-to)</span></td><td>Há um grande guarda-roupa na frente da cama.</td></tr>
+    <tr><td>7. La sedia è dietro la scrivania. <button class="audio-btn" onclick="speak('La sedia è dietro la scrivania.')">🔊</button></td><td><span class="ipa">/la ˈsɛ.dja ɛ ˈdjɛ.tro la skri.vaˈni.a/</span><br><span class="pronuncia-guia">(La SÉ-dia é DIÉ-tro la scri-va-NÍ-a)</span></td><td>A cadeira está atrás da escrivaninha.</td></tr>
+    <tr><td>8. Le mie scarpe sono sotto il letto. <button class="audio-btn" onclick="speak('Le mie scarpe sono sotto il letto.')">🔊</button></td><td><span class="ipa">/le ˈmi.e ˈskar.pe ˈso.no ˈsot.to il ˈlɛt.to/</span><br><span class="pronuncia-guia">(Le MÍ-e SCÁR-pe SÔ-no SÓT-to il LÉT-to)</span></td><td>Meus sapatos estão debaixo da cama.</td></tr>
+    <tr><td>9. Ci sono molti vestiti dentro l'armadio. <button class="audio-btn" onclick="speak('Ci sono molti vestiti dentro l\'armadio.')">🔊</button></td><td><span class="ipa">/tʃi ˈso.no ˈmol.ti veˈsti.ti ˈden.tro larˈma.djo/</span><br><span class="pronuncia-guia">(Tchi SÔ-no MÓL-ti ves-TÍ-ti DÊN-tro lar-MÁ-dio)</span></td><td>Há muitas roupas dentro do guarda-roupa.</td></tr>
+    <tr><td>10. Il computer è sopra la scrivania. <button class="audio-btn" onclick="speak('Il computer è sopra la scrivania.')">🔊</button></td><td><span class="ipa">/il komˈpju.ter ɛ ˈso.pra la skri.vaˈni.a/</span><br><span class="pronuncia-guia">(Il com-PIÚ-ter é SÔ-pra la scri-va-NÍ-a)</span></td><td>O computador está em cima da escrivaninha.</td></tr>
+    <tr><td>11. C'è un bel tappeto tra il letto e l'armadio. <button class="audio-btn" onclick="speak('C\'è un bel tappeto tra il letto e l\'armadio.')">🔊</button></td><td><span class="ipa">/tʃɛ um bɛl tapˈpe.to tra il ˈlɛt.to e larˈma.djo/</span><br><span class="pronuncia-guia">(Tché um bél tap-PÊ-to tra il LÉT-to e lar-MÁ-dio)</span></td><td>Há um belo tapete entre a cama e o guarda-roupa.</td></tr>
+    <tr><td>12. La porta è vicino alla finestra. <button class="audio-btn" onclick="speak('La porta è vicino alla finestra.')">🔊</button></td><td><span class="ipa">/la ˈpɔr.ta ɛ viˈtʃi.no ˈal.la fiˈnɛ.stra/</span><br><span class="pronuncia-guia">(La PÓR-ta é vi-TCHÍ-no ÁL-la fi-NÉS-tra)</span></td><td>A porta é perto da janela.</td></tr>
+    <tr><td>13. Cosa c'è in quel cassetto? <button class="audio-btn" onclick="speak('Cosa c\'è in quel cassetto?')">🔊</button></td><td><span class="ipa">/ˈkɔ.za tʃɛ in kwel kasˈset.to/</span><br><span class="pronuncia-guia">(CÓ-za tché in quél cas-SÉT-to?)</span></td><td>O que há naquela gaveta?</td></tr>
+    <tr><td>14. Nel cassetto ci sono le mie calze. <button class="audio-btn" onclick="speak('Nel cassetto ci sono le mie calze.')">🔊</button></td><td><span class="ipa">/nel kasˈset.to tʃi ˈso.no le ˈmi.e ˈkal.tse/</span><br><span class="pronuncia-guia">(Nel cas-SÉT-to tchi SÔ-no le MÍ-e CÁL-tse)</span></td><td>Na gaveta há as minhas meias.</td></tr>
+    <tr><td>15. Non c'è più spazio nel mio armadio. <button class="audio-btn" onclick="speak('Non c\'è più spazio nel mio armadio.')">🔊</button></td><td><span class="ipa">/non tʃɛ ˈpju ˈspat.tsjo nel ˈmi.o arˈma.djo/</span><br><span class="pronuncia-guia">(Non tché piú SPÁ-tsio nel MÍ-o ar-MÁ-dio)</span></td><td>Não há mais espaço no meu guarda-roupa.</td></tr>
+    <tr><td>16. Ci sono troppi libri sulla tua scrivania. <button class="audio-btn" onclick="speak('Ci sono troppi libri sulla tua scrivania.')">🔊</button></td><td><span class="ipa">/tʃi ˈso.no ˈtrɔp.pi ˈli.bri ˈsul.la ˈtu.a skri.vaˈni.a/</span><br><span class="pronuncia-guia">(Tchi SÔ-no TRÓP-pi LÍ-bri SÚL-la TÚ-a scri-va-NÍ-a)</span></td><td>Há livros demais na sua escrivaninha.</td></tr>
+    <tr><td>17. La sveglia è accanto alla lampada. <button class="audio-btn" onclick="speak('La sveglia è accanto alla lampada.')">🔊</button></td><td><span class="ipa">/la ˈzveʎ.ʎa ɛ akˈkan.to ˈal.la ˈlam.pa.da/</span><br><span class="pronuncia-guia">(La ZVÉ-lha é ak-CÁN-to ÁL-la LÁM-pa-da)</span></td><td>O despertador está ao lado da luminária.</td></tr>
+    <tr><td>18. C'è un quadro sopra il mio letto. <button class="audio-btn" onclick="speak('C\'è un quadro sopra il mio letto.')">🔊</button></td><td><span class="ipa">/tʃɛ un ˈkwa.dro ˈso.pra il ˈmi.o ˈlɛt.to/</span><br><span class="pronuncia-guia">(Tché un QUÁ-dro SÔ-pra il MÍ-o LÉT-to)</span></td><td>Há um quadro acima da minha cama.</td></tr>
+    <tr><td>19. La mia camera da letto è di fronte al bagno. <button class="audio-btn" onclick="speak('La mia camera da letto è di fronte al bagno.')">🔊</button></td><td><span class="ipa">/la ˈmi.a ˈka.me.ra da ˈlɛt.to ɛ di ˈfron.te al ˈbaɲ.ɲo/</span><br><span class="pronuncia-guia">(La MÍ-a CÁ-me-ra da LÉT-to é di FRÔN-te al BÁ-nho)</span></td><td>Meu quarto fica em frente ao banheiro.</td></tr>
+    <tr><td>20. Sul pavimento c'è un tappeto persiano. <button class="audio-btn" onclick="speak('Sul pavimento c\'è un tappeto persiano.')">🔊</button></td><td><span class="ipa">/sul pa.viˈmen.to tʃɛ un tapˈpe.to perˈsja.no/</span><br><span class="pronuncia-guia">(Sul pa-vi-MÊN-to tché un tap-PÊ-to per-SIÁ-no)</span></td><td>No chão há um tapete persa.</td></tr>
+    <tr><td>21. La coperta è sopra le lenzuola. <button class="audio-btn" onclick="speak('La coperta è sopra le lenzuola.')">🔊</button></td><td><span class="ipa">/la koˈpɛr.ta ɛ ˈso.pra le lenˈtswɔ.la/</span><br><span class="pronuncia-guia">(La co-PÉR-ta é SÔ-pra le len-TSUÔ-la)</span></td><td>O cobertor está sobre os lençóis.</td></tr>
+    <tr><td>22. Non c'è nessuno nella stanza. <button class="audio-btn" onclick="speak('Non c\'è nessuno nella stanza.')">🔊</button></td><td><span class="ipa">/non tʃɛ nesˈsu.no ˈnel.la ˈstan.tsa/</span><br><span class="pronuncia-guia">(Non tché nes-SÚ-no NÉL-la STÁN-tsa)</span></td><td>Não há ninguém no cômodo.</td></tr>
+    <tr><td>23. Ci sono le tende alla finestra. <button class="audio-btn" onclick="speak('Ci sono le tende alla finestra.')">🔊</button></td><td><span class="ipa">/tʃi ˈso.no le ˈtɛn.de ˈal.la fiˈnɛ.stra/</span><br><span class="pronuncia-guia">(Tchi SÔ-no le TÊN-de ÁL-la fi-NÉS-tra)</span></td><td>Há cortinas na janela.</td></tr>
+    <tr><td>24. Fuori dalla finestra c'è un albero. <button class="audio-btn" onclick="speak('Fuori dalla finestra c\'è un albero.')">🔊</button></td><td><span class="ipa">/ˈfwɔ.ri ˈdal.la fiˈnɛ.stra tʃɛ un ˈal.be.ro/</span><br><span class="pronuncia-guia">(FUÓ-ri DÁL-la fi-NÉS-tra tché un ÁL-be-ro)</span></td><td>Fora da janela há uma árvore.</td></tr>
+    <tr><td>25. Dentro il mio cuore ci sei solo tu. <button class="audio-btn" onclick="speak('Dentro il mio cuore ci sei solo tu.')">🔊</button></td><td><span class="ipa">/ˈden.tro il ˈmi.o ˈkwɔ.re tʃi ˈsɛi ˈso.lo ˈtu/</span><br><span class="pronuncia-guia">(DÊN-tro il MÍ-o CUÓ-re tchi séi SÔ-lo tu)</span></td><td>Dentro do meu coração só existe você.</td></tr>
+    <tr><td>26. C'è un po' di disordine in camera mia. <button class="audio-btn" onclick="speak('C\'è un po\' di disordine in camera mia.')">🔊</button></td><td><span class="ipa">/tʃɛ um pɔ di diˈzor.di.ne in ˈka.me.ra ˈmi.a/</span><br><span class="pronuncia-guia">(Tché um pó di di-ZÓR-di-ne in CÁ-me-ra MÍ-a)</span></td><td>Há um pouco de bagunça no meu quarto.</td></tr>
+    <tr><td>27. Quanti libri ci sono in quella libreria? <button class="audio-btn" onclick="speak('Quanti libri ci sono in quella libreria?')">🔊</button></td><td><span class="ipa">/ˈkwan.ti ˈli.bri tʃi ˈso.no in ˈkwel.la li.breˈri.a/</span><br><span class="pronuncia-guia">(QUÁN-ti LÍ-bri tchi SÔ-no in QUÉL-la li-bre-RÍ-a?)</span></td><td>Quantos livros há naquela estante?</td></tr>
+    <tr><td>28. Ci sono più di cento libri. <button class="audio-btn" onclick="speak('Ci sono più di cento libri.')">🔊</button></td><td><span class="ipa">/tʃi ˈso.no ˈpju di ˈtʃɛn.to ˈli.bri/</span><br><span class="pronuncia-guia">(Tchi SÔ-no piú di TCHÊN-to LÍ-bri)</span></td><td>Há mais de cem livros.</td></tr>
+    <tr><td>29. Il telecomando non è sul comodino. <button class="audio-btn" onclick="speak('Il telecomando non è sul comodino.')">🔊</button></td><td><span class="ipa">/il te.le.koˈman.do non ɛ sul ko.moˈdi.no/</span><br><span class="pronuncia-guia">(Il te-le-co-MÁN-do non é sul co-mo-DÍ-no)</span></td><td>O controle remoto não está na mesa de cabeceira.</td></tr>
+    <tr><td>30. Forse è sotto il cuscino. <button class="audio-btn" onclick="speak('Forse è sotto il cuscino.')">🔊</button></td><td><span class="ipa">/ˈfor.se ɛ ˈsot.to il kuʃˈʃi.no/</span><br><span class="pronuncia-guia">(FÓR-se é SÓT-to il cu-SHÍ-no)</span></td><td>Talvez esteja debaixo do travesseiro.</td></tr>
+    <tr><td>31. C'è una foto di famiglia sulla parete. <button class="audio-btn" onclick="speak('C\'è una foto di famiglia sulla parete.')">🔊</button></td><td><span class="ipa">/tʃɛ ˈu.na ˈfɔ.to di faˈmiʎ.ʎa ˈsul.la paˈre.te/</span><br><span class="pronuncia-guia">(Tché Ú-na FÓ-to di fa-MÍ-lha SÚL-la pa-RÊ-te)</span></td><td>Há uma foto de família na parede.</td></tr>
+    <tr><td>32. Ci sono due letti in questa camera. <button class="audio-btn" onclick="speak('Ci sono due letti in questa camera.')">🔊</button></td><td><span class="ipa">/tʃi ˈso.no ˈdu.e ˈlɛt.ti in ˈkwe.sta ˈka.me.ra/</span><br><span class="pronuncia-guia">(Tchi SÔ-no DÚ-e LÉT-ti in QUÊS-ta CÁ-me-ra)</span></td><td>Há duas camas neste quarto.</td></tr>
+    <tr><td>33. La mia stanza è al secondo piano. <button class="audio-btn" onclick="speak('La mia stanza è al secondo piano.')">🔊</button></td><td><span class="ipa">/la ˈmi.a ˈstan.tsa ɛ al seˈkon.do ˈpja.no/</span><br><span class="pronuncia-guia">(La MÍ-a STÁN-tsa é al se-CÔN-do PIÁ-no)</span></td><td>Meu quarto fica no segundo andar.</td></tr>
+    <tr><td>34. Non c'è un tappeto, ma c'è il parquet. <button class="audio-btn" onclick="speak('Non c\'è un tappeto, ma c\'è il parquet.')">🔊</button></td><td><span class="ipa">/non tʃɛ un tapˈpe.to ma tʃɛ il parˈkɛ/</span><br><span class="pronuncia-guia">(Non tché un tap-PÊ-to, ma tché il par-KÉ)</span></td><td>Não há um tapete, mas há o assoalho de madeira.</td></tr>
+    <tr><td>35. Le chiavi sono dentro la borsa. <button class="audio-btn" onclick="speak('Le chiavi sono dentro la borsa.')">🔊</button></td><td><span class="ipa">/le ˈkja.vi ˈso.no ˈden.tro la ˈbor.sa/</span><br><span class="pronuncia-guia">(Le QUIÁ-vi SÔ-no DÊN-tro la BÓR-sa)</span></td><td>As chaves estão dentro da bolsa.</td></tr>
+    <tr><td>36. C'è un gatto che dorme sulla coperta. <button class="audio-btn" onclick="speak('C\'è un gatto che dorme sulla coperta.')">🔊</button></td><td><span class="ipa">/tʃɛ un ˈɡat.to ke ˈdɔr.me ˈsul.la koˈpɛr.ta/</span><br><span class="pronuncia-guia">(Tché un GÁT-to ke DÓR-me SÚL-la co-PÉR-ta)</span></td><td>Há um gato que dorme sobre o cobertor.</td></tr>
+    <tr><td>37. Accanto al mio letto c'è una pianta. <button class="audio-btn" onclick="speak('Accanto al mio letto c\'è una pianta.')">🔊</button></td><td><span class="ipa">/akˈkan.to al ˈmi.o ˈlɛt.to tʃɛ ˈu.na ˈpjan.ta/</span><br><span class="pronuncia-guia">(Ak-CÁN-to al MÍ-o LÉT-to tché Ú-na PIÁN-ta)</span></td><td>Ao lado da minha cama há uma planta.</td></tr>
+    <tr><td>38. Ci sono delle riviste sul tavolino. <button class="audio-btn" onclick="speak('Ci sono delle riviste sul tavolino.')">🔊</button></td><td><span class="ipa">/tʃi ˈso.no ˈdel.le riˈvi.ste sul ta.voˈli.no/</span><br><span class="pronuncia-guia">(Tchi SÔ-no DÉL-le ri-VÍS-te sul ta-vo-LÍ-no)</span></td><td>Há umas revistas na mesinha.</td></tr>
+    <tr><td>39. Il mio cellulare è tra il cuscino e il letto. <button class="audio-btn" onclick="speak('Il mio cellulare è tra il cuscino e il letto.')">🔊</button></td><td><span class="ipa">/il ˈmi.o tʃel.luˈla.re ɛ tra il kuʃˈʃi.no e il ˈlɛt.to/</span><br><span class="pronuncia-guia">(Il MÍ-o tchel-lu-LÁ-re é tra il cu-SHÍ-no e il LÉT-to)</span></td><td>Meu celular está entre o travesseiro e a cama.</td></tr>
+    <tr><td>40. C'è sempre un po' di sole che entra dalla finestra. <button class="audio-btn" onclick="speak('C\'è sempre un po\' di sole che entra dalla finestra.')">🔊</button></td><td><span class="ipa">/tʃɛ ˈsɛm.pre um pɔ di ˈso.le ke ˈen.tra ˈdal.la fiˈnɛ.stra/</span><br><span class="pronuncia-guia">(Tché SÊM-pre um pó di SÔ-le ke ÊN-tra DÁL-la fi-NÉS-tra)</span></td><td>Há sempre um pouco de sol que entra pela janela.</td></tr>
+    <tr><td>41. Non ci sono più sedie libere. <button class="audio-btn" onclick="speak('Non ci sono più sedie libere.')">🔊</button></td><td><span class="ipa">/non tʃi ˈso.no ˈpju ˈsɛ.dje ˈli.be.re/</span><br><span class="pronuncia-guia">(Non tchi SÔ-no piú SÉ-die LÍ-be-re)</span></td><td>Não há mais cadeiras livres.</td></tr>
+    <tr><td>42. C'è qualcuno alla porta? <button class="audio-btn" onclick="speak('C\'è qualcuno alla porta?')">🔊</button></td><td><span class="ipa">/tʃɛ kwalˈku.no ˈal.la ˈpɔr.ta/</span><br><span class="pronuncia-guia">(Tché qual-CÚ-no ÁL-la PÓR-ta?)</span></td><td>Há alguém na porta?</td></tr>
+    <tr><td>43. Dietro la porta c'è un appendiabiti. <button class="audio-btn" onclick="speak('Dietro la porta c\'è un appendiabiti.')">🔊</button></td><td><span class="ipa">/ˈdjɛ.tro la ˈpɔr.ta tʃɛ un ap.penˈdja.bi.ti/</span><br><span class="pronuncia-guia">(DIÉ-tro la PÓR-ta tché un ap-pen-DIÁ-bi-ti)</span></td><td>Atrás da porta há um cabideiro.</td></tr>
+    <tr><td>44. La mia camera è al piano di sopra. <button class="audio-btn" onclick="speak('La mia camera è al piano di sopra.')">🔊</button></td><td><span class="ipa">/la ˈmi.a ˈka.me.ra ɛ al ˈpja.no di ˈso.pra/</span><br><span class="pronuncia-guia">(La MÍ-a CÁ-me-ra é al PIÁ-no di SÔ-pra)</span></td><td>Meu quarto fica no andar de cima.</td></tr>
+    <tr><td>45. Che disordine! Ci sono vestiti dappertutto. <button class="audio-btn" onclick="speak('Che disordine! Ci sono vestiti dappertutto.')">🔊</button></td><td><span class="ipa">/ke diˈzor.di.ne tʃi ˈso.no veˈsti.ti dap.perˈtut.to/</span><br><span class="pronuncia-guia">(Ke di-ZÓR-di-ne! Tchi SÔ-no ves-TÍ-ti dap-per-TÚT-to)</span></td><td>Que bagunça! Há roupas por toda parte.</td></tr>
+    <tr><td>46. Sotto il tappeto non c'è niente. <button class="audio-btn" onclick="speak('Sotto il tappeto non c\'è niente.')">🔊</button></td><td><span class="ipa">/ˈsot.to il tapˈpe.to non tʃɛ ˈnjɛn.te/</span><br><span class="pronuncia-guia">(SÓT-to il tap-PÊ-to non tché NIÊN-te)</span></td><td>Debaixo do tapete não há nada.</td></tr>
+    <tr><td>47. Vicino alla mia casa c'è un parco. <button class="audio-btn" onclick="speak('Vicino alla mia casa c\'è un parco.')">🔊</button></td><td><span class="ipa">/viˈtʃi.no ˈal.la ˈmi.a ˈka.za tʃɛ um ˈpar.ko/</span><br><span class="pronuncia-guia">(Vi-TCHÍ-no ÁL-la MÍ-a KÁ-za tché um PÁR-co)</span></td><td>Perto da minha casa há um parque.</td></tr>
+    <tr><td>48. C'è solo una sedia in questa stanza. <button class="audio-btn" onclick="speak('C\'è solo una sedia in questa stanza.')">🔊</button></td><td><span class="ipa">/tʃɛ ˈso.lo ˈu.na ˈsɛ.dja in ˈkwe.sta ˈstan.tsa/</span><br><span class="pronuncia-guia">(Tché SÔ-lo Ú-na SÉ-dia in QUÊS-ta STÁN-tsa)</span></td><td>Há apenas uma cadeira neste cômodo.</td></tr>
+    <tr><td>49. Nella libreria ci sono i miei libri preferiti. <button class="audio-btn" onclick="speak('Nella libreria ci sono i miei libri preferiti.')">🔊</button></td><td><span class="ipa">/ˈnel.la li.breˈri.a tʃi ˈso.no i ˈmjɛ.i ˈli.bri pre.feˈri.ti/</span><br><span class="pronuncia-guia">(NÉL-la li-bre-RÍ-a tchi SÔ-no i miêi LÍ-bri pre-fe-RÍ-ti)</span></td><td>Na estante estão os meus livros preferidos.</td></tr>
+    <tr><td>50. Il letto è fra la porta e la finestra. <button class="audio-btn" onclick="speak('Il letto è fra la porta e la finestra.')">🔊</button></td><td><span class="ipa">/il ˈlɛt.to ɛ fra la ˈpɔr.ta e la fiˈnɛ.stra/</span><br><span class="pronuncia-guia">(Il LÉT-to é fra la PÓR-ta e la fi-NÉS-tra)</span></td><td>A cama fica entre a porta e a janela.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: La Stanza dei Sogni</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Per molti italiani, la camera da letto non è solo un posto per dormire, ma un vero e proprio "rifugio". È lo spazio più intimo e personale della casa. Spesso, specialmente per i giovani che vivono con i genitori, la camera è l'unico luogo dove possono esprimere pienamente la loro personalità. Sulle pareti ci sono i poster dei loro cantanti o attori preferiti. Sulla scrivania ci sono i libri che amano, il computer per studiare e giocare, e magari qualche foto degli amici. Dentro l'armadio non ci sono solo i vestiti, ma anche ricordi e segreti. C'è una grande attenzione alla decorazione: una bella coperta sul letto, un tappeto colorato, una lampada con una luce calda. È il luogo dove si sogna, si studia, si ascolta la musica e si parla al telefono per ore. In un paese dove la vita sociale e familiare è molto intensa, avere una propria "stanza" dove ritirarsi è fondamentale per trovare un po' di pace e di ordine nel proprio mondo.
+</p>
+<p><strong>Pergunta:</strong> De acordo com o texto, por que o quarto é tão importante para os jovens italianos?</p>
+<ol type="A">
+  <li>Porque é o maior cômodo da casa.</li>
+  <li>Porque é o único lugar onde eles podem cozinhar.</li>
+  <li>Porque é um espaço pessoal onde eles podem expressar sua identidade e encontrar privacidade.</li>
+</ol>
+<p><strong>Gabarito:</strong> <span class="gabarito-oculto">Resposta correta: C</span></p>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Complete com `c'è` ou `ci sono`: "Sul tavolo _________ due bicchieri." -> <span class="gabarito-oculto">ci sono</span></li>
+    <li>Escolha a preposição correta: "Il gatto dorme (su/sotto) il letto." -> <span class="gabarito-oculto">sotto</span></li>
+    <li>Complete com `c'è` ou `ci sono`: "In cucina _________ un grande frigorifero." -> <span class="gabarito-oculto">c'è</span></li>
+    <li>Traduza para o italiano: "Na frente da casa há um jardim." -> <span class="gabarito-oculto">Davanti alla casa c'è un giardino.</span></li>
+    <li>Escolha a preposição correta: "I miei vestiti sono (fuori/dentro) l'armadio." -> <span class="gabarito-oculto">dentro</span></li>
+    <li>Complete a frase: "Che cosa _________ in quella scatola?" -> <span class="gabarito-oculto">c'è</span></li>
+    <li>Traduza para o italiano: "Atrás de você há uma cadeira." -> <span class="gabarito-oculto">Dietro di te c'è una sedia.</span></li>
+    <li>Complete com `c'è` ou `ci sono`: "Non _________ più biglietti per il concerto." -> <span class="gabarito-oculto">ci sono</span></li>
+    <li>Escolha a preposição correta: "Abito (vicino a / lontano da) la stazione." -> <span class="gabarito-oculto">vicino a</span></li>
+    <li>Traduza para o italiano: "Há muitas pessoas na praça." -> <span class="gabarito-oculto">Ci sono molte persone in piazza.</span></li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: Os Dois Sons da Letra S</h4>
+  <p>A letra 'S' em italiano pode ter dois sons distintos, como em português. Saber a diferença é importante para uma boa pronúncia.</p>
+  <ul>
+    <li><strong>S "dura" ou "surda" (som de /s/, como em "sapo"):</strong>
+      <ul>
+        <li>No início de palavra antes de vogal: <strong>s</strong>ole, <strong>s</strong>edia, <strong>s</strong>era.</li>
+        <li>Depois de uma consoante: pen<strong>s</strong>are.</li>
+        <li>Quando é dupla (<strong>ss</strong>): ca<strong>ss</strong>a, ro<strong>ss</strong>o.</li>
+        <li>Antes de consoantes surdas (c, f, p, q, t): <strong>s</strong>cuola, <strong>s</strong>trada.</li>
+      </ul>
+    </li>
+    <li><strong>S "doce" ou "sonora" (som de /z/, como em "casa"):</strong>
+      <ul>
+        <li>Quando está entre duas vogais: ca<strong>s</strong>a, ro<strong>s</strong>a, u<strong>s</strong>are, co<strong>s</strong>a. (Esta é a regra mais comum, mas há exceções!)</li>
+        <li>Antes de consoantes sonoras (b, d, g, l, m, n, r, v): <strong>s</strong>veglia, <strong>s</strong>baglio.</li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>La Pennichella / Il Riposo Pomeridiano</h4>
+  <p>Em muitas partes da Itália, especialmente no Sul e em cidades menores, a tradição da <strong>"pennichella"</strong> ou <strong>"riposo pomeridiano"</strong> (a soneca ou o descanso da tarde) ainda é muito forte. É o equivalente da "siesta" espanhola. Geralmente, depois do almoço, entre 13:00 e 16:00, a vida na cidade desacelera. Muitas lojas fecham, as ruas ficam mais vazias e as pessoas voltam para casa para descansar, e muitas vezes, tirar um cochilo no quarto. Isso não é visto como preguiça, mas como uma maneira inteligente de recarregar as energias e evitar o calor mais forte do dia, especialmente no verão. É uma tradição que valoriza a qualidade de vida e o bem-estar, mostrando que nem tudo precisa ser feito com pressa.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>O vocabulário do <strong>quarto de dormir</strong> permite descrever nosso espaço mais pessoal.</li>
+  <li>Usa-se <strong>c'è</strong> para indicar a existência de algo no <strong>singular</strong> (<em>C'è un letto</em>).</li>
+  <li>Usa-se <strong>ci sono</strong> para indicar a existência de algo no <strong>plural</strong> (<em>Ci sono due cuscini</em>).</li>
+  <li>As <strong>preposições de lugar</strong> (<em>su, sotto, dentro, davanti a, dietro, ecc.</em>) são essenciais para descrever a localização exata dos objetos.</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Descreva o seu quarto (ou um quarto imaginário) em pelo menos 4 frases. Em cada frase, use `c'è` ou `ci sono` e uma preposição de lugar diferente. Exemplo: <em>"Nella mia camera c'è un letto grande. Sotto il letto ci sono le mie scarpe. Davanti alla finestra c'è una scrivania..."</em>. Seja o mais detalhista possível! <em>Buon lavoro!</em> (Bom trabalho!)</p>
+
+</body>
+</html>
